@@ -413,7 +413,7 @@ export const projects: Project[] = [
     description: "Agencia de desarrollo, IA y automatizaciones.",
     category: "Agencia",
     status: "active",
-    cover: { src: "/images/projects/hancel-content/logo.png", alt: "Hancel", fit: "contain", bg: "#ffffff" },
+    cover: { src: "/images/projects/hancel/logo.png", alt: "Hancel", fit: "contain", bg: "#ffffff" },
   },
   {
     slug: "nottface",
