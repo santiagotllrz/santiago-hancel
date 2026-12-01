@@ -298,7 +298,7 @@ export const projects: Project[] = [
     year: "26",
     name: "Índice Agro",
     title: "Índice Agro",
-    href: "https://www.instagram.com/indiceagro.co/",
+    href: "https://indiceagro.co",
     description:
       "Medio sobre agricultura en Colombia. Impulsado con AI y los agentes de Hancel Content. +50 mil seguidores en redes logrados en solo un mes y +10 millones de visualizaciones.",
     category: "Comunidad y media",
@@ -306,9 +306,9 @@ export const projects: Project[] = [
     about:
       "Medio digital sobre el agro colombiano, con presencia en Instagram, Facebook y un portal de noticias propio. Publica a diario noticias, contenido educativo por cultivo y datos de precios, producidos y publicados de forma autónoma con los agentes de Hancel Content. Nació para construir comunidad y llevar tráfico a Sandia, y hoy tiene audiencia en Colombia, México, Estados Unidos y otros países.",
     links: [
+      { label: "indiceagro.co", href: "https://indiceagro.co" },
       { label: "Instagram", href: "https://www.instagram.com/indiceagro.co" },
       { label: "Facebook", href: "https://www.facebook.com/people/%C3%8Dndice-Agro/61593986745138/" },
-      { label: "app.usesandia.com", href: "https://app.usesandia.com" },
     ],
     highlights: [
       "Agente que investiga en internet los hechos de un tema, los analiza, crea las piezas, redacta y publica contenido para 3 canales (Instagram, Facebook y portal) de forma autónoma, sin intervención de una persona.",
