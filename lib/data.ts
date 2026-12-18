@@ -80,7 +80,7 @@ export const site = {
    * a su emoji al pasar el cursor por encima.
    */
   intro:
-    "Soy AI product & software engineer. Construyo productos con [IA|🤖] y [agentes|🦾] de principio a fin, siempre en modo [fundador|🚀]. Lideré el producto de la primera app oficial de Colombia Tech Fest, con más de 3.000 usuarios activos, y construí Índice Agro, un medio operado por agentes que superó los 100 mil seguidores en mes y medio y los 10 millones de visualizaciones. Hoy construyo infraestructura de datos e IA para el [agro|🌾].",
+    "Soy AI product & software engineer. Construyo productos con [IA|🤖] y [agentes|🦾] de principio a fin, siempre en modo [fundador|🚀]. Lideré el producto de la primera app oficial de Colombia Tech Fest, con más de 3.000 usuarios activos, y construí Índice Agro, un medio operado por agentes que superó los 100 mil seguidores en mes y medio y suma 6.000 visitantes recurrentes al mes en su portal. Hoy construyo infraestructura de datos e IA para el [agro|🌾].",
 };
 
 /**
