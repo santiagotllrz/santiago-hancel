@@ -80,7 +80,7 @@ export const site = {
    * a su emoji al pasar el cursor por encima.
    */
   intro:
-    "Soy AI product & software engineer. Construyo software y productos con [IA|🤖] y [agentes|🦾], me encanta estar en todo el proceso de creación, siempre en modo [fundador|🚀] con todo lo que toco. Ahora mismo estoy construyendo algo propio, en [stealth|🥷]. Cuando no estoy construyendo, me encuentras [caminando|🚶], en el [campo|🌾] o de [excursión|🥾].",
+    "Soy AI product & software engineer. Construyo productos con [IA|🤖] y [agentes|🦾] de principio a fin, siempre en modo [fundador|🚀]. Lideré el producto de la primera app oficial de Colombia Tech Fest, con más de 3.000 usuarios activos, y construí Índice Agro, un medio operado por agentes que superó los 100 mil seguidores en mes y medio y los 10 millones de visualizaciones. Hoy construyo infraestructura de datos e IA para el [agro|🌾].",
 };
 
 /**
@@ -248,14 +248,14 @@ export const projects: Project[] = [
     category: "Agtech",
     status: "active",
     about:
-      "Infraestructura de datos e IA para el agro colombiano, empezando por precios. Un agente recopila y estructura diariamente las cotizaciones oficiales de las centrales de abastos y construye un histórico de precios por producto y central. Los productores y comerciantes lo consultan desde una web app ligera, sin registro, y pueden recibir alertas diarias de precios por WhatsApp. El objetivo es reducir la asimetría de información en la cadena y digitalizar al agricultor que nunca ha usado tecnología en su negocio.",
+      "Infraestructura de datos e IA para el agro en Colombia y México, empezando por precios. Un agente recopila y estructura diariamente las cotizaciones oficiales de las centrales de abastos y construye un histórico de precios por producto y central. Los productores y comerciantes lo consultan desde una web app ligera, sin registro, y pueden recibir alertas diarias de precios por WhatsApp. El objetivo es reducir la asimetría de información en la cadena y digitalizar al agricultor que nunca ha usado tecnología en su negocio.",
     links: [{ label: "usesandia.com", href: "https://usesandia.com" }],
     highlights: [
       "Agente que busca, monitorea y carga en base de datos los cambios en las cotizaciones de precios, de forma autónoma: más de 49.403 registros de cotizaciones.",
       "Histórico de precios construido a diario, sin intervención manual: más de 143 días de datos cargados de forma ininterrumpida.",
       "Más de 23 mil impresiones de búsqueda en Google.",
       "Sistema de alertas diarias de precios por WhatsApp sobre la API oficial de WhatsApp Business.",
-      "Precios históricos por producto y central de abastos: 41 productos en 19 centrales, en ciudades como Bogotá, Medellín, Cartagena, Cali y Santa Marta.",
+      "Monitoreo del mercado agrícola en dos países: en Colombia, 300 productos en 83 centrales de abastos; en México, más de 1.000 productos en 46 centrales.",
     ],
     stack: [
       "Next.js",
@@ -300,7 +300,7 @@ export const projects: Project[] = [
     title: "Índice Agro",
     href: "https://indiceagro.co",
     description:
-      "Medio sobre agricultura en Colombia. Impulsado con AI y los agentes de Hancel Content. +50 mil seguidores en redes logrados en solo un mes y +10 millones de visualizaciones.",
+      "Medio sobre agricultura en Colombia. Impulsado con AI y los agentes de Hancel Content. +100 mil seguidores en redes en mes y medio y +10 millones de visualizaciones.",
     category: "Comunidad y media",
     status: "active",
     about:
@@ -314,7 +314,9 @@ export const projects: Project[] = [
       "Agente que investiga en internet los hechos de un tema, los analiza, crea las piezas, redacta y publica contenido para 3 canales (Instagram, Facebook y portal) de forma autónoma, sin intervención de una persona.",
       "Agente que genera ideas para reels y escribe los guiones escena por escena: más de 30 ideas y guiones, con más de 100 mil visualizaciones en promedio por reel.",
       "Más de 500 publicaciones en redes y más de 250 artículos escritos de forma autónoma para el portal de noticias, con un CTR promedio en Google de 2,6%.",
-      "Más de 50 mil seguidores en redes en un solo mes y más de 11 millones de visualizaciones.",
+      "Más de 100 mil seguidores en redes en mes y medio y más de 10 millones de visualizaciones.",
+      "6.000 visitas recurrentes mensuales al portal de noticias, a través de SEO y tráfico desde redes sociales.",
+      "3 millones de visualizaciones recurrentes mensuales en redes sociales solo en posts (sin contar videos) publicados por agentes de IA, logradas en un solo mes.",
       "Más de 22 piezas de contenido publicadas al día, todos los días: noticias, educativos por cultivo y datos de precios.",
     ],
     stack: [
@@ -368,7 +370,7 @@ export const projects: Project[] = [
       "Sistema de agentes de IA especializados en ingesta, análisis y generación que investiga cualquier tema o nicho y produce contenido original de forma autónoma. Filtra noticias con criterios editoriales propios, como momentum, actualidad y temas sensibles, y redacta citando fuentes. Funciona sobre una taxonomía de contenido por capas (pilar, tema, intención, narración, canal, formato y plantilla) que se reutiliza en cuentas de cualquier tema. Es el motor detrás de todo el medio Índice Agro y de las redes de otros fundadores.",
     links: [{ label: "app.hancel.xyz", href: "https://app.hancel.xyz" }],
     highlights: [
-      "Impulsa Índice Agro de punta a punta: más de 50 mil seguidores en un mes y más de 11 millones de visualizaciones.",
+      "Impulsa Índice Agro de punta a punta: más de 100 mil seguidores en mes y medio y más de 10 millones de visualizaciones.",
       "Más de 500 publicaciones en redes y más de 250 artículos generados y publicados sin intervención humana.",
       "Más de 22 piezas al día en 3 canales, todos los días.",
       "Más de 30 guiones de reels escena por escena, con más de 100 mil visualizaciones en promedio.",
@@ -503,7 +505,7 @@ export const about = {
     "Hola, soy Santiago. Soy software & product AI engineer y construyo productos con IA. La mayor parte de mi experiencia ha sido en startups, trabajando cerca de producto y de los equipos fundadores, aunque también he hecho trabajo independiente. Empecé en el mundo corporativo, pero rápidamente me di cuenta de que no era lo mío.",
     "Me encanta automatizar todo. Desde que jugaba Minecraft armaba mis propias granjas automáticas; ahora hago lo mismo en el mundo real.",
     "Estoy en octavo semestre de Ingeniería de Sistemas y recientemente me gradué de Makers como Makers Coding Fellow, cohorte 2026-2.",
-    "Ahora estoy construyendo un proyecto propio, todavía en stealth. En los lugares donde he trabajado siempre terminé involucrándome en el producto más allá de mi rol, así que tenía sentido intentarlo por mi cuenta.",
+    "Hoy lidero mis propios productos: Sandia, infraestructura de datos e IA que monitorea el mercado agrícola de Colombia (300 productos en 83 centrales de abastos) y México (más de 1.000 productos en 46 centrales), e Índice Agro, un medio operado por agentes que superó los 100 mil seguidores en mes y medio y los 10 millones de visualizaciones. En cada empresa donde trabajé terminé liderando producto más allá de mi rol; ahora lo hago por mi cuenta.",
     "Fuera del trabajo me gusta caminar, salir al campo y hacer excursiones.",
   ],
 };
